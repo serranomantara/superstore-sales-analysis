@@ -14,10 +14,10 @@ Superstore Sales Analysis
     - Power BI
       
 4. Project Workflow
-  1. Data preparation and cleaning.
-  2. Exploratory data analysis using Excel.
-  3. Data analysis using SQL.
-  4. Data visualization using Power BI.
+   - Data preparation and cleaning.
+   - Exploratory data analysis using Excel.
+   - Data analysis using SQL.
+   - Data visualization using Power BI.
      
 5. Dashboard Preview
     Insert dashboard screenshot here.
